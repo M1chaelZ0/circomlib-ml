@@ -51,6 +51,7 @@ template mnist() {
     }
 
     for (var i=0; i<10; i++) {
+        log(dense.out[i]);
         argmax.in[i] <== dense.out[i];
     }
 
