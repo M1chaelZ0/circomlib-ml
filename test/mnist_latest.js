@@ -17,9 +17,8 @@ describe("mnist latest test", function () {
 
     it("should return correct output", async () => {
         const circuit = await wasm_tester(path.join(__dirname, "circuits", "mnist_latest_test.circom"));
-        //await circuit.loadConstraints();
-        //assert.equal(circuit.nVars, 70524);
-        //assert.equal(circuit.constraints.length, 67403);
+        await circuit.loadConstraints();
+        console.log(circuit.nVars, circuit.constraints.length);
 
         let INPUT = {};
 
